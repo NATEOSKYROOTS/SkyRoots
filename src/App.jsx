@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import { Rocket, Hammer, TreeDeciduous, Users, ChevronRight, MapPin, Radio, Lock, ShieldAlert, CreditCard, CheckCircle2 } from "lucide-react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 // --- Fill these in after you complete PayPal setup ---
 // 1) Client ID: from developer.paypal.com > Apps & Credentials (Live app)
@@ -391,6 +392,7 @@ export default function SkyrootsApp() {
       <footer className="px-6 sm:px-10 py-8 border-t border-[#EFE9DB1A] font-mono text-xs text-[#EFE9DB66]">
         Skyroots — Fly · Build · Roots · Circle
       </footer>
+      <SpeedInsights />
     </div>
   );
 }
